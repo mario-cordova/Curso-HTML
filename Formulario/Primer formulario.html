@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>formularioo</title>
+</head>
+<body>
+    <h1>Formulario</h1>
+    <form action="HTML recibidor.html" method="post">
+        <p><label for="nombre"> Nombre: <input type="text" id="nombre" ></label></p>
+        <p><label for="apellido"> Apellido: <input type="text" id="apellido" ></label></p>
+        <p><label for="edad"> Edad: <input type="text" id="edad" ></label></p>
+        <p><label for="observacion"> Observación: <textarea name="observacion" id="observacion"></textarea></label></p>
+
+        <p><label> Estatura:
+            <select id="estatura">
+                <option value="<1.50"> < 1.50mts </option>
+                <option value="1.51 a 1.60">  1.51 a 1.60mts </option>
+                <option value="1.61 a 1.70" selected>  1.61 a 1.70mts </option>
+                <option value="1.71 a 1.80">  1.71 a 1.80mts </option>
+                <option value=">1.80"> >1.80 </option>
+            </select>
+        
+        </label></p>
+        
+        <p><b>Color de ojos:</b></p>
+        <input type="radio" name="ojos" value="cafe">
+        <label>Café</label> <br>
+        <input type="radio" name="ojos" value="verde">
+        <label>Verde</label> <br>
+        <input type="radio" name="ojos" value="azul">
+        <label>Azul</label> <br>
+        <input type="radio" name="ojos" value="otro">
+        <label>Otro</label> <br>
+
+        <br>
+        <button type="submit"> Enviar</button>
+    
+    </form>
+
+</body>
+</html>
